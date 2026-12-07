@@ -23,14 +23,15 @@ Web interactiva para un taller de detailing de Fernán Núñez (Córdoba). Entra
 
 ## 🏢 Proyectos para clientes
 
-| [Fonso Vargas](https://portfolio-fonsovargas.puntozerosl.es) | [Dynamic Health](https://dynamichealth.es) |
-|:---:|:---:|
-| <a href="https://portfolio-fonsovargas.puntozerosl.es"><img src="img/fonsovargas.jpg" alt="Portfolio de Fonso Vargas con forma de mesa de mezclas"></a> | <a href="https://dynamichealth.es"><img src="img/dynamichealth.jpg" alt="Web de Dynamic Health"></a> |
-| Portfolio de DJ con una mesa de mezclas que suena | Web de salud y bienestar |
+| [Glade Cocktail Bar](https://www.cartabarglade.es) | [Fonso Vargas](https://portfolio-fonsovargas.puntozerosl.es) | [Dynamic Health](https://dynamichealth.es) |
+|:---:|:---:|:---:|
+| <a href="https://www.cartabarglade.es"><img src="img/glade.jpg" alt="Carta digital de Glade Cocktail Bar en el móvil"></a> | <a href="https://portfolio-fonsovargas.puntozerosl.es"><img src="img/fonsovargas.jpg" alt="Portfolio de Fonso Vargas con forma de mesa de mezclas"></a> | <a href="https://dynamichealth.es"><img src="img/dynamichealth.jpg" alt="Web de Dynamic Health"></a> |
+| Carta digital con fotos, desde el QR de la mesa | Portfolio de DJ con una mesa de mezclas que suena | Web de salud y bienestar |
 
 | Proyecto | Qué es | Web |
 |---|---|---|
 | **[Top Detail Garage](https://github.com/Dario-Acosta-Sanchez/topdetail)** | Web interactiva de detailing | [topdetailgarage.es](https://topdetailgarage.es) |
+| **[Glade Cocktail Bar](https://github.com/Dario-Acosta-Sanchez/Glade)** | Carta digital con fotos | [cartabarglade.es](https://www.cartabarglade.es) |
 | **[Fonso Vargas](https://github.com/Dario-Acosta-Sanchez/portfolio-fonsovargas)** | Portfolio de DJ interactivo | [portfolio-fonsovargas.puntozerosl.es](https://portfolio-fonsovargas.puntozerosl.es) |
 | **[Bar Los Caballos](https://github.com/Dario-Acosta-Sanchez/LosCaballos)** | Carta digital y versión imprimible | [barloscaballos.es](https://barloscaballos.es) |
 | **[Cafetería Shiara](https://github.com/Dario-Acosta-Sanchez/shiara)** | Landing y carta digital | [shiara.puntozerosl.es](https://shiara.puntozerosl.es) |
