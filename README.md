@@ -6,10 +6,32 @@ Estudiante de **Ingeniería Informática** en la Universidad de Córdoba y cofun
 
 ---
 
+## ⭐ Proyecto destacado: Top Detail Garage
+
+<a href="https://topdetailgarage.es"><img src="img/topdetail.jpg" alt="Web de Top Detail Garage en ordenador y móvil" width="100%"></a>
+
+Web interactiva para un taller de detailing de Fernán Núñez (Córdoba). Entras en el taller, eliges un servicio y ves el coche pasar del antes al después.
+
+- Versión propia para móvil y para ordenador, en la misma dirección
+- Animaciones de cada servicio: limpieza, pulido, cerámico, tintado y extras
+- Cesta de servicios que termina en una cita por WhatsApp
+- HTML, CSS y JavaScript, sin dependencias
+
+**[Ver la web →](https://topdetailgarage.es)** · [Código](https://github.com/Dario-Acosta-Sanchez/topdetail)
+
+---
+
 ## 🏢 Proyectos para clientes
+
+| [Fonso Vargas](https://portfolio-fonsovargas.puntozerosl.es) | [Dynamic Health](https://dynamichealth.es) |
+|:---:|:---:|
+| <a href="https://portfolio-fonsovargas.puntozerosl.es"><img src="img/fonsovargas.jpg" alt="Portfolio de Fonso Vargas con forma de mesa de mezclas"></a> | <a href="https://dynamichealth.es"><img src="img/dynamichealth.jpg" alt="Web de Dynamic Health"></a> |
+| Portfolio de DJ con una mesa de mezclas que suena | Web de salud y bienestar |
 
 | Proyecto | Qué es | Web |
 |---|---|---|
+| **[Top Detail Garage](https://github.com/Dario-Acosta-Sanchez/topdetail)** | Web interactiva de detailing | [topdetailgarage.es](https://topdetailgarage.es) |
+| **[Fonso Vargas](https://github.com/Dario-Acosta-Sanchez/portfolio-fonsovargas)** | Portfolio de DJ interactivo | [portfolio-fonsovargas.puntozerosl.es](https://portfolio-fonsovargas.puntozerosl.es) |
 | **[Bar Los Caballos](https://github.com/Dario-Acosta-Sanchez/LosCaballos)** | Carta digital y versión imprimible | [barloscaballos.es](https://barloscaballos.es) |
 | **[Cafetería Shiara](https://github.com/Dario-Acosta-Sanchez/shiara)** | Landing y carta digital | [shiara.puntozerosl.es](https://shiara.puntozerosl.es) |
 | **[PRIMOR INC](https://github.com/Dario-Acosta-Sanchez/primorinc)** | Web corporativa con catálogo de productos | [primorinc.puntozerosl.es](https://primorinc.puntozerosl.es) |
